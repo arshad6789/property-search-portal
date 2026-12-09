@@ -1,10 +1,8 @@
 name: Deploy demo to GitHub Pages
 
-# Publishes the web UI (src/main/resources/static). Without the Java backend it runs in demo mode.
+# Optional: publishes only the web UI (src/main/resources/static) when Pages source is "GitHub Actions".
+# The repo currently deploys Pages from the main branch, where index.html redirects to the UI.
 on:
-  push:
-    branches: [main]
-    paths: ['src/main/resources/static/**', '.github/workflows/pages.yml']
   workflow_dispatch:
 
 permissions:
