@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NestFind — Property Search Portal</title>
+  <meta name="description" content="Search homes, villas, plots and offices across Kerala by city, price, bedrooms or distance. Agents manage listings and enquiries; admins see a dashboard.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="#search" aria-label="NestFind home">
+      <svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="var(--brand)"/><path d="M9 18 18 10l9 8v9a1 1 0 0 1-1 1h-5v-6h-6v6h-5a1 1 0 0 1-1-1z" fill="#fff"/><circle cx="27" cy="9" r="4" fill="var(--accent)"/></svg>
+      <span>NestFind</span>
+    </a>
+    <nav id="nav" aria-label="Main">
+      <a href="#search" data-v="search">Search</a>
+      <a href="#listings" data-v="listings" data-role="AGENT ADMIN" hidden>My listings</a>
+      <a href="#enquiries" data-v="enquiries" data-role="AGENT ADMIN" hidden>Enquiries</a>
+      <a href="#dashboard" data-v="dashboard" data-role="ADMIN" hidden>Dashboard</a>
+    </nav>
+    <div class="auth" id="auth"><button class="btn" id="signInBtn">Agent sign in</button></div>
+  </header>
+  <div class="banner" id="banner" hidden></div>
+
+  <main>
+    <section class="view" id="view-search">
+      <div class="hero">
+        <div class="wrap">
+          <h1>Find your next home in Kerala</h1>
+          <p>Search by city, price, bedrooms or distance from where you want to live.</p>
+          <form class="search" id="searchForm" autocomplete="off">
+            <div class="seg" role="radiogroup" aria-label="Buy or rent">
+              <label><input type="radio" name="listingType" value="SALE" checked><span>Buy</span></label>
+              <label><input type="radio" name="listingType" value="RENT"><span>Rent</span></label>
+            </div>
+            <label class="grow"><span>Location or keyword</span><input name="q" type="search" placeholder="e.g. Kakkanad, villa, beach"></label>
+            <label><span>City</span><select name="city" id="citySel"><option value="">All cities</option></select></label>
+            <label><span>Type</span><select name="type"><option value="">Any type</option><option value="APARTMENT">Apartment</option><option value="VILLA">Villa</option><option value="HOUSE">House</option><option value="PLOT">Plot</option><option value="COMMERCIAL">Commercial</option></select></label>
+            <label><span>Min price</span><select name="minPrice" id="minPrice"></select></label>
+            <label><span>Max price</span><select name="maxPrice" id="maxPrice"></select></label>
+            <label><span>Bedrooms</span><select name="minBedrooms"><option value="">Any</option><option value="1">1+</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option></select></label>
+            <label><span>Near</span><select name="near" id="nearSel"><option value="">Anywhere</option></select></label>
+            <label><span>Within</span><select name="radiusKm"><option value="5">5 km</option><option value="10" selected>10 km</option><option value="25">25 km</option><option value="50">50 km</option></select></label>
+            <button class="btn accent" type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+      <div class="wrap results">
+        <div class="toolbar">
+          <p id="count" aria-live="polite">Loading listings…</p>
+          <label class="sort"><span>Sort</span><select id="sortSel"><option value="newest">Newest</option><option value="price_asc">Price: low to high</option><option value="price_desc">Price: high to low</option><option value="distance">Nearest</option></select></label>
+        </div>
+        <div class="layout">
+          <div><div class="grid" id="grid"></div><div class="pager" id="pager"></div></div>
+          <aside class="mapbox" aria-label="Map of results"><svg id="map" role="img" aria-label="Schematic map of Kerala with result pins"></svg><p class="mapnote">Schematic map · hover a pin or card</p></aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="view wrap pad" id="view-listings" hidden></section>
+    <section class="view wrap pad" id="view-enquiries" hidden></section>
+    <section class="view wrap pad" id="view-dashboard" hidden></section>
+  </main>
+
+  <dialog id="dlg"><div id="dlgBody"></div></dialog>
+  <div class="toast" id="toast" role="status"></div>
+  <footer class="foot">NestFind · Spring Boot + vanilla JS · by Arshad Muhammed Hashim · <a href="https://github.com/arshad6789/property-search-portal">Source on GitHub</a></footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+[
+ {
+  "name": "Kochi",
+  "lat": 9.9816,
+  "lng": 76.2999
+ },
+ {
+  "name": "Thiruvananthapuram",
+  "lat": 8.5241,
+  "lng": 76.9366
+ },
+ {
+  "name": "Kozhikode",
+  "lat": 11.2588,
+  "lng": 75.7804
+ },
+ {
+  "name": "Thrissur",
+  "lat": 10.5276,
+  "lng": 76.2144
+ },
+ {
+  "name": "Alappuzha",
+  "lat": 9.4981,
+  "lng": 76.3388
+ },
+ {
+  "name": "Kottayam",
+  "lat": 9.5916,
+  "lng": 76.5222
+ }
+]

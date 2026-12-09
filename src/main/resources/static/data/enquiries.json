@@ -1,0 +1,34 @@
+[
+ {
+  "propertyIndex": 0,
+  "name": "Rohan Menon",
+  "email": "rohan.menon@example.com",
+  "phone": "+91 98470 11223",
+  "message": "Is the price negotiable? I'd like to visit this weekend.",
+  "hoursAgo": 5
+ },
+ {
+  "propertyIndex": 2,
+  "name": "Sneha Thomas",
+  "email": "sneha.t@example.com",
+  "phone": "",
+  "message": "Are pets allowed? I have a small dog.",
+  "hoursAgo": 20
+ },
+ {
+  "propertyIndex": 18,
+  "name": "David Varghese",
+  "email": "david.v@example.com",
+  "phone": "+91 94460 55667",
+  "message": "Can the villa be used as a registered homestay?",
+  "hoursAgo": 30
+ },
+ {
+  "propertyIndex": 7,
+  "name": "Aisha Rahman",
+  "email": "aisha.r@example.com",
+  "phone": "",
+  "message": "Is bank loan approval available for this project?",
+  "hoursAgo": 52
+ }
+]
